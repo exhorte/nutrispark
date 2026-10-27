@@ -1,5 +1,2 @@
-streamlit
-pandas
-scikit-learn
-imbalanced-learn
-joblib
+# The app shares the project's dependencies.
+-r ../requirements.txt

@@ -1,0 +1,116 @@
+{
+  "calibrated": {
+    "max_f1": {
+      "params": {},
+      "strategy": "max_f1",
+      "threshold": 0.037599216469810015,
+      "validation_metrics": {
+        "f1": 0.8668555240793202,
+        "fn": 72,
+        "fp": 22,
+        "n_flagged": 328,
+        "precision": 0.9329268292682927,
+        "recall": 0.8095238095238095,
+        "tn": 226580,
+        "tp": 306
+      }
+    },
+    "recommended": "max_f1",
+    "reference_0.5": {
+      "note": "conventional default, not assumed optimal",
+      "strategy": "reference",
+      "threshold": 0.5
+    },
+    "target_recall_80": {
+      "params": {
+        "target": 0.8
+      },
+      "strategy": "target_recall",
+      "threshold": 0.06428769345134351,
+      "validation_metrics": {
+        "f1": 0.8620199146514935,
+        "fn": 75,
+        "fp": 22,
+        "n_flagged": 325,
+        "precision": 0.9323076923076923,
+        "recall": 0.8015873015873016,
+        "tn": 226580,
+        "tp": 303
+      }
+    },
+    "target_recall_90": {
+      "params": {
+        "target": 0.9
+      },
+      "strategy": "target_recall",
+      "threshold": 0.00035241034197088704,
+      "validation_metrics": {
+        "f1": 0.013939703628002044,
+        "fn": 37,
+        "fp": 48206,
+        "n_flagged": 48547,
+        "precision": 0.007024120954950873,
+        "recall": 0.9021164021164021,
+        "tn": 178396,
+        "tp": 341
+      }
+    }
+  },
+  "raw": {
+    "max_f1": {
+      "params": {},
+      "strategy": "max_f1",
+      "threshold": 0.38705718517303467,
+      "validation_metrics": {
+        "f1": 0.8668555240793202,
+        "fn": 72,
+        "fp": 22,
+        "n_flagged": 328,
+        "precision": 0.9329268292682927,
+        "recall": 0.8095238095238095,
+        "tn": 226580,
+        "tp": 306
+      }
+    },
+    "recommended": "max_f1",
+    "reference_0.5": {
+      "note": "conventional default, not assumed optimal",
+      "strategy": "reference",
+      "threshold": 0.5
+    },
+    "target_recall_80": {
+      "params": {
+        "target": 0.8
+      },
+      "strategy": "target_recall",
+      "threshold": 0.43462255597114563,
+      "validation_metrics": {
+        "f1": 0.8620199146514935,
+        "fn": 75,
+        "fp": 22,
+        "n_flagged": 325,
+        "precision": 0.9323076923076923,
+        "recall": 0.8015873015873016,
+        "tn": 226580,
+        "tp": 303
+      }
+    },
+    "target_recall_90": {
+      "params": {
+        "target": 0.9
+      },
+      "strategy": "target_recall",
+      "threshold": 0.000421926291892305,
+      "validation_metrics": {
+        "f1": 0.1068463105122983,
+        "fn": 37,
+        "fp": 5664,
+        "n_flagged": 6005,
+        "precision": 0.05678601165695254,
+        "recall": 0.9021164021164021,
+        "tn": 220938,
+        "tp": 341
+      }
+    }
+  }
+}

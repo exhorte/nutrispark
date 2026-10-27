@@ -216,3 +216,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- FraudLens additions -------------------------------------------------
+# Raw data is never committed (licence/size). Obtain it as described in docs/DATA_CARD.md.
+data/raw/
+data/*.csv
+creditcard.csv
+creditcard*.csv
+*.arff
+# Generated artifacts: re-create with `python -m fraudlens.cli train`
+model/pipeline_*.joblib
+reports/predictions/
+build/
+.venv/
+
+# Local tooling
+.claude/

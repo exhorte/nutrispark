@@ -1,8 +1,11 @@
-numpy>=1.24
-pandas>=2.0
-matplotlib>=3.7
-seaborn>=0.13
-scikit-learn>=1.4
-imbalanced-learn>=0.12
-xgboost>=2.0
-jupyter>=1.0
+# Runtime dependencies (lower bounds). The combination below was tested with:
+#   Python 3.14.5, numpy 2.5.4, pandas 3.1.0, scikit-learn 1.9.1,
+#   imbalanced-learn 0.14.2, xgboost 3.4.1, joblib 1.6.0, matplotlib 3.11.2, streamlit 1.66.1
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.6
+imbalanced-learn>=0.13
+xgboost>=2.1
+joblib>=1.4
+matplotlib>=3.8
+streamlit>=1.66

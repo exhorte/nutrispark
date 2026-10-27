@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8.0
+ruff>=0.5
+# Only needed to open the legacy exploration notebook
+jupyter>=1.0
+seaborn>=0.13

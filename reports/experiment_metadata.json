@@ -1,0 +1,240 @@
+{
+  "active_variant": "raw",
+  "calibration": {
+    "decision": "best calibrator (sigmoid) does not improve both Brier and log loss over the raw scores in nested CV; raw scores kept",
+    "method": "sigmoid"
+  },
+  "data": {
+    "n_duplicates_removed": 1081,
+    "n_fraud": 473,
+    "n_rows": 283726,
+    "n_rows_raw": 284807,
+    "path": "data/raw/creditcard.csv",
+    "sha256": "990eca3c0935d0dcc0161daf301a71ffad18b16d63f4bd336e0518d638f9e587",
+    "source": "file"
+  },
+  "elapsed_seconds": 1793.9,
+  "features": [
+    "Time",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "files": {
+    "calibrated": {
+      "name": "pipeline_calibrated.joblib",
+      "sha256": "98e283c773b178047030876a79370d095b5e7058955e2478f5ed19daed1e597b"
+    },
+    "raw": {
+      "name": "pipeline_raw.joblib",
+      "sha256": "253dec52a324508d9da635af1a8af4ed98516cde2711551d5b29bed6efae43af"
+    }
+  },
+  "library_versions": {
+    "imbalanced-learn": "0.14.2",
+    "joblib": "1.6.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "python": "3.14.5",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "model_version": "2026-10-27-253dec52a3",
+  "notice": "Educational project; not validated for production fraud decisions.",
+  "project": "FraudLens",
+  "protocol": {
+    "cv_folds": 5,
+    "drop_duplicates": true,
+    "include_combined": false,
+    "models": [
+      "dummy",
+      "logreg",
+      "rf",
+      "xgb"
+    ],
+    "primary_metric": "average_precision",
+    "profile": "full",
+    "seed": 42,
+    "split": {
+      "fraud_rate_test": 0.0016741268107003137,
+      "fraud_rate_train": 0.0016653449643140364,
+      "n_fraud_test": 95,
+      "n_fraud_train": 378,
+      "n_test": 56746,
+      "n_train": 226980,
+      "test_fingerprint": "1cec1bdaccc66944",
+      "train_fingerprint": "49964892988ebd40"
+    },
+    "test_size": 0.2
+  },
+  "selected": {
+    "config_id": "xgb__none",
+    "criterion": "highest mean CV average_precision",
+    "cv_mean": 0.8441368735555226,
+    "cv_std": 0.027797712986450514,
+    "eligible": [
+      "xgb__none",
+      "rf__smote",
+      "xgb__class_weight",
+      "rf__class_weight",
+      "rf__none",
+      "xgb__smote",
+      "logreg__none",
+      "logreg__smote",
+      "logreg__class_weight"
+    ],
+    "gap_to_runner_up": 0.0016431107810905843,
+    "label": "XGBoost \u2014 No rebalancing",
+    "made_before_test_evaluation": true,
+    "metric": "average_precision",
+    "model": "xgb",
+    "runner_up": "rf__smote",
+    "runner_up_cv_mean": 0.842493762774432,
+    "selected_at_utc": "2026-10-27T12:14:34+00:00",
+    "strategy": "none",
+    "within_one_std": true
+  },
+  "thresholds": {
+    "calibrated": {
+      "max_f1": {
+        "params": {},
+        "strategy": "max_f1",
+        "threshold": 0.037599216469810015,
+        "validation_metrics": {
+          "f1": 0.8668555240793202,
+          "fn": 72,
+          "fp": 22,
+          "n_flagged": 328,
+          "precision": 0.9329268292682927,
+          "recall": 0.8095238095238095,
+          "tn": 226580,
+          "tp": 306
+        }
+      },
+      "recommended": "max_f1",
+      "reference_0.5": {
+        "note": "conventional default, not assumed optimal",
+        "strategy": "reference",
+        "threshold": 0.5
+      },
+      "target_recall_80": {
+        "params": {
+          "target": 0.8
+        },
+        "strategy": "target_recall",
+        "threshold": 0.06428769345134351,
+        "validation_metrics": {
+          "f1": 0.8620199146514935,
+          "fn": 75,
+          "fp": 22,
+          "n_flagged": 325,
+          "precision": 0.9323076923076923,
+          "recall": 0.8015873015873016,
+          "tn": 226580,
+          "tp": 303
+        }
+      },
+      "target_recall_90": {
+        "params": {
+          "target": 0.9
+        },
+        "strategy": "target_recall",
+        "threshold": 0.00035241034197088704,
+        "validation_metrics": {
+          "f1": 0.013939703628002044,
+          "fn": 37,
+          "fp": 48206,
+          "n_flagged": 48547,
+          "precision": 0.007024120954950873,
+          "recall": 0.9021164021164021,
+          "tn": 178396,
+          "tp": 341
+        }
+      }
+    },
+    "raw": {
+      "max_f1": {
+        "params": {},
+        "strategy": "max_f1",
+        "threshold": 0.38705718517303467,
+        "validation_metrics": {
+          "f1": 0.8668555240793202,
+          "fn": 72,
+          "fp": 22,
+          "n_flagged": 328,
+          "precision": 0.9329268292682927,
+          "recall": 0.8095238095238095,
+          "tn": 226580,
+          "tp": 306
+        }
+      },
+      "recommended": "max_f1",
+      "reference_0.5": {
+        "note": "conventional default, not assumed optimal",
+        "strategy": "reference",
+        "threshold": 0.5
+      },
+      "target_recall_80": {
+        "params": {
+          "target": 0.8
+        },
+        "strategy": "target_recall",
+        "threshold": 0.43462255597114563,
+        "validation_metrics": {
+          "f1": 0.8620199146514935,
+          "fn": 75,
+          "fp": 22,
+          "n_flagged": 325,
+          "precision": 0.9323076923076923,
+          "recall": 0.8015873015873016,
+          "tn": 226580,
+          "tp": 303
+        }
+      },
+      "target_recall_90": {
+        "params": {
+          "target": 0.9
+        },
+        "strategy": "target_recall",
+        "threshold": 0.000421926291892305,
+        "validation_metrics": {
+          "f1": 0.1068463105122983,
+          "fn": 37,
+          "fp": 5664,
+          "n_flagged": 6005,
+          "precision": 0.05678601165695254,
+          "recall": 0.9021164021164021,
+          "tn": 220938,
+          "tp": 341
+        }
+      }
+    }
+  },
+  "trained_at_utc": "2026-10-27T12:21:07+00:00"
+}

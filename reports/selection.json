@@ -1,0 +1,24 @@
+{
+  "config_id": "xgb__none",
+  "criterion": "highest mean CV average_precision",
+  "cv_mean": 0.8441368735555226,
+  "cv_std": 0.027797712986450514,
+  "eligible": [
+    "xgb__none",
+    "rf__smote",
+    "xgb__class_weight",
+    "rf__class_weight",
+    "rf__none",
+    "xgb__smote",
+    "logreg__none",
+    "logreg__smote",
+    "logreg__class_weight"
+  ],
+  "gap_to_runner_up": 0.0016431107810905843,
+  "made_before_test_evaluation": true,
+  "metric": "average_precision",
+  "runner_up": "rf__smote",
+  "runner_up_cv_mean": 0.842493762774432,
+  "selected_at_utc": "2026-10-27T12:14:34+00:00",
+  "within_one_std": true
+}
